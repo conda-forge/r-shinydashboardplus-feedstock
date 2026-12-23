@@ -3,7 +3,7 @@
 
 package:
   name: r-shinydashboardplus
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2681d51d08639aba38e38c14346397f9712696acb762edc017f6c07f8341a038
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
